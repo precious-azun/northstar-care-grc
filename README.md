@@ -1,79 +1,88 @@
-# NorthStar Care Group — GRC Portfolio
+# NorthStar Care Group. Page One
 
-> **Fictional organisation.** NorthStar Care Group is a simulated healthcare and disability services provider created for GRC learning and portfolio evidence. No real employer, client, patient, or staff information is used.
+Week 1 artifact by Precious Azun.
 
-**Author:** Precious Azun  
-**Focus:** Healthcare/privacy GRC, third-party/vendor risk, AI governance (human in the loop)  
-**Frameworks in progress:** NIST CSF / NIST AI RMF, ISO/IEC 27001, ISO/IEC 42001, SOC 2 concepts  
-**Status:** Week 1 — page one in progress
+NorthStar Care Group is a fictional organisation I created for my GRC learning. It is not a real employer. No real client, patient or staff information is used here.
 
-## Page One — Organisation Scope (fill in)
+My focus is healthcare and privacy GRC. I am also learning vendor risk and AI governance, with a human checking the work before it is used.
 
-### 1. Scope
-- Countries served: Canada / United States / Australia *(confirm and edit)*
-- Organisation type: *[e.g. residential disability care + day program + care coordination]*
-- Size: *[staff count, homes/sites, clients — fictional numbers]*
-- In scope for GRC: *[systems, services, data]*
-- Out of scope: *[what this portfolio does not cover]*
+## What I learned in Week 1
 
-### 2. Services
-- *[Service 1]*
-- *[Service 2]*
-- *[Service 3]*
+GRC is documentation, analysis, fair hearing and collaboration with people. A person can specialise in governance or in compliance.
 
-### 3. Systems
-| System | Purpose | Owner | Data held |
+For NorthStar, this means we write decisions down. We hear the people affected before a decision is final. One named person owns each decision and is accountable for it.
+
+## Scope
+
+NorthStar is based in Alberta, Canada. My own job search is global and remote. NorthStar stays Canadian so the care model is clear and believable.
+
+NorthStar runs residential homes for adults with disabilities. It also runs a day program and coordinates care, staffing and transportation.
+
+The size is 6 homes and 1 day program site. There are about 90 staff and about 60 clients. This size sounds about right for the organisation I want to run one day.
+
+This page covers client and staff records. It also covers scheduling, vendor systems, incident records and any AI tool staff may use.
+
+Clinical diagnosis and treatment are out of scope. GRC supports safe operations. It does not replace clinicians.
+
+## Systems we use
+
+| System | What it is for | Owner | Information it holds |
 |---|---|---|---|
-| *[e.g. Microsoft 365]* | *[email/docs]* | *[role]* | *[internal]* |
-| *[care records system]* | | | |
-| *[scheduling / HR / finance]* | | | |
+| Microsoft 365 | Email, documents and meetings | Operations Manager | Internal work and some client references |
+| Care records system | Client plans, notes and incidents | Care Services Coordinator | Health and disability records, names, addresses and ID |
+| Scheduling and HR system | Shifts, onboarding and training | HR Lead | Staff personal information and payroll related data |
+| Finance system | Invoicing and funding reports | Finance Lead | Financial and funder information |
 
-### 4. Sensitive information
-- *[e.g. client health and disability records]*
-- *[staff HR and payroll data]*
-- *[incident and safeguarding records]*
+## Sensitive information
 
-### 5. Proposed AI tools
-| AI tool / use case | Purpose | Human checker | Data used |
+Client information is our most sensitive information. This includes names, addresses, ID, health records, disability records, behaviour notes and incident records.
+
+We also hold staff HR, scheduling and payroll information. We hold safeguarding reports and family contact details.
+
+Client names, addresses and ID are high risk information. If this information is exposed, a client can be identified and harmed. Trust in NorthStar would be lost. Protecting client information comes first.
+
+## AI at NorthStar today
+
+NorthStar does not use AI in care delivery. No AI decides care. No AI files notes. No AI sorts clients.
+
+My concern is shadow AI. Staff may use Microsoft Copilot or ChatGPT on their own for ideas or drafting, without approval. A staff member could paste a client name, address, ID or note into a public AI tool. That would be a privacy breach, even if the person only wanted ideas faster.
+
+Our rules are simple.
+
+No client information goes into Copilot, ChatGPT or any public AI tool. This means no names, no addresses, no ID, no notes and no incident details.
+
+Staff may ask for general ideas only. No client or staff details are allowed until a tool is formally approved.
+
+AI output is only a draft. A named human checks it before it is used, filed or sent.
+
+New AI tools must go through intake and approval before use. Not after.
+
+| AI use | Status | Who checks it | Information allowed |
 |---|---|---|---|
-| *[e.g. note summarisation]* | | | |
-| *[triage / scheduling support]* | | | |
+| Copilot or ChatGPT for general ideas | Shadow use. We govern it, we do not ignore it | The staff member using it. The site lead is accountable | No client information |
+| Note summarisation | Proposed only. Not in use | Shift lead approves before filing | Only after approval and privacy review |
+| Scheduling support | Proposed only. Not in use | Coordinator makes the final roster | Only after approval |
+| Triage decision support | Proposed only. Not in use | Coordinator or clinician decides | Only after approval and privacy review |
 
-### 6. Decision-makers / RACI
+## Who decides
+
 | Decision | Responsible | Accountable | Consulted | Informed |
 |---|---|---|---|---|
-| Approve new AI tool | | | | |
-| Accept a risk | | | | |
-| Approve a vendor | | | | |
-| Respond to incident | | | | |
+| Approve a new AI tool | GRC Lead | Operations Manager | Care Coordinator and Privacy | All site leads |
+| Accept a risk | Risk owner | Operations Manager | People affected | Site leads |
+| Approve a vendor | GRC Lead | Finance Lead | IT and Privacy | Site leads |
+| Respond to an incident | Site lead | Operations Manager | Privacy and HR | Family or funder if required |
 
-### 7. Top 3 risks (Week 1)
-1. **Risk:** *[what can go wrong]* — Cause: *[ ]* — Impact: *[ ]* — Owner: *[ ]*
-2. **Risk:** *[ ]* — Cause: *[ ]* — Impact: *[ ]* — Owner: *[ ]*
-3. **Risk:** *[ ]* — Cause: *[ ]* — Impact: *[ ]* — Owner: *[ ]*
+Fair hearing matters here. Before we accept a risk or approve a tool, we consult the people affected. We do not only inform them after the decision.
 
-### 8. AI intake fields (every new AI tool)
-- Owner:
-- Purpose / problem it solves:
-- Data used (and is it sensitive?):
-- Human oversight (who checks, who can override):
-- Vendor / model:
-- Risks and mitigations:
-- Approval decision and date:
-- Reassessment trigger / review date:
+## Top 3 risks
 
-## Repository structure
-- `week-01/` to `week-12/` — one artifact per lesson
-- `risk/risk-register.csv` — living risk register
-- `ai-governance/ai-inventory.csv` — AI system inventory
-- `policies/` — draft policies
-- `controls/` — control mapping and evidence notes
-- `vendors/` — vendor / third-party risk reviews
-- `evidence/` — screenshots, exports, audit-ready evidence (fictional only)
-- `docs/` — notes, decisions, lessons learned
+1. Client information is exposed. This includes names, addresses and ID. It can happen if records are shared too widely, if a vendor has more access than needed, or if details are pasted into a public AI tool. The client can be identified and harmed. This is our top risk because client identity information is high risk. Owner: GRC Lead.
 
-## How to read this portfolio
-Each weekly folder has a README: what I learned, what I built, decisions made, and what I would do in a real organisation. Artifacts are ticked only when built and explainable.
+2. Staff use shadow AI without rules. Staff use Copilot or ChatGPT for ideas with no guidance. Sensitive details can leave NorthStar systems and unchecked drafts can be used. Owner: Care Services Coordinator.
 
-## Disclaimer
-Simulated environment for learning. Framework references are for study; this is not legal, clinical, or compliance advice for any real organisation.
+3. Former staff keep system access. This can happen when an offboarding step is missed. The person could still reach sensitive records. Owner: HR Lead.
+
+## AI intake
+
+Before any new AI tool is approved, we record the owner and the purpose. We record what information it will use and how sensitive that information is. We record who checks the output and who can override it. We record the vendor, the risks, the approval decision and the date. We also record what would make us review the tool again.
