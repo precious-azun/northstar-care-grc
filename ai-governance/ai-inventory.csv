@@ -1,0 +1,2 @@
+ai_id,tool_or_use_case,owner,purpose,data_used,sensitive_data,human_oversight,override,vendor_or_model,risks,mitigations,approval_decision,approval_date,reassessment_trigger,review_date,status
+AI-001,,,,,,,,,,,,,,,Proposed

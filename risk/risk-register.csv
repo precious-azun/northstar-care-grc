@@ -1,0 +1,4 @@
+risk_id,title,cause,event,impact,likelihood,severity,rating,owner,existing_controls,treatment,residual_rating,review_date,status
+R-001,,,,,,,,,,,,,Open
+R-002,,,,,,,,,,,,,Open
+R-003,,,,,,,,,,,,,Open
