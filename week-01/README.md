@@ -1,4 +1,4 @@
-# Precious People Care Group
+# Precious People Care Group. Page One
 
 Week 1 artifact by Precious Azun.
 
@@ -70,11 +70,22 @@ flowchart TB
     end
 
     subgraph DECIDE["Who decides"]
-        direction LR
-        OPS["Operations Manager<br/>accountable"]
-        GRCLEAD["GRC Lead"]
-        CARELEAD["Care Services<br/>Coordinator"]
+        direction TB
+        BOARD["Board of Directors<br/>sets direction and risk appetite"]
+        PRES["President<br/>accountable overall"]
+        DIRECTORS["Director of Client Services and Director of Finance<br/>own risk in their areas"]
+        GRCLEAD["GRC Lead<br/>beside the President, checks evidence and escalates"]
         HRLEAD["HR Lead"]
+        MANAGER["Client Services Manager"]
+        COORDLEAD["Coordinators of Client Services"]
+        SUPERVISOR["Supervisors of Client Services"]
+        BOARD --> PRES
+        PRES --> DIRECTORS
+        PRES --> GRCLEAD
+        PRES --> HRLEAD
+        DIRECTORS --> MANAGER
+        MANAGER --> COORDLEAD
+        COORDLEAD --> SUPERVISOR
     end
 
     HUMAN["Human checker<br/>Checks every AI draft<br/>Can stop or override it<br/>No client information in public AI"]
@@ -103,7 +114,7 @@ flowchart TB
     class CLIENT,HEALTH,STAFF data
     class EXPOSE,SHADOW,ACCESS risk
     class DOC,FAIR,OWNER,REVIEW grc
-    class OPS,GRCLEAD,CARELEAD,HRLEAD decide
+    class BOARD,PRES,DIRECTORS,GRCLEAD,HRLEAD,MANAGER,COORDLEAD,SUPERVISOR decide
     class HUMAN human
 
     style SERVICES fill:#f0fdf4,stroke:#16a34a,stroke-width:2px
@@ -118,9 +129,9 @@ flowchart TB
 
 | System | What it is for | Owner | Information it holds |
 |---|---|---|---|
-| ShareVision | Care records, client plans, notes and incidents | Care Services Coordinator | Health and disability records, names, addresses and ID |
-| Sparkrock | Scheduling and finance, shifts, invoicing and funding reports | Finance Lead | Staff scheduling, financial and funder information |
-| Microsoft 365 | Email, documents and meetings | Operations Manager | Internal work and some client references |
+| ShareVision | Care records, client plans, notes and incidents | Director of Client Services, with the Client Services Manager day to day | Health and disability records, names, addresses and ID |
+| Sparkrock | Scheduling and finance, shifts, invoicing and funding reports | Director of Finance | Staff scheduling, financial and funder information |
+| Microsoft 365 | Email, documents and meetings | President, with the GRC Lead checking access | Internal work and some client references |
 | Dynamics HR | HR, onboarding and training | HR Lead | Staff personal information and payroll related data |
 
 ## Sensitive information
@@ -149,29 +160,35 @@ New AI tools must go through intake and approval before use. Not after.
 
 | AI use | Status | Who checks it | Information allowed |
 |---|---|---|---|
-| Copilot or ChatGPT for general ideas | Shadow use. We govern it, we do not ignore it | The staff member using it. The site lead is accountable | No client information |
+| Copilot or ChatGPT for general ideas | Shadow use. We govern it, we do not ignore it | The staff member using it. The Supervisor of Client Services checks, and the Coordinator of Client Services is accountable for the site | No client information |
 | Note summarisation | Proposed only. Not in use | Shift lead approves before filing | Only after approval and privacy review |
-| Scheduling support | Proposed only. Not in use | Coordinator makes the final roster | Only after approval |
-| Triage decision support | Proposed only. Not in use | Coordinator or clinician decides | Only after approval and privacy review |
+| Scheduling support | Proposed only. Not in use | Coordinator of Client Services makes the final roster | Only after approval |
+| Triage decision support | Proposed only. Not in use | Coordinator of Client Services or clinician decides | Only after approval and privacy review |
 
 ## Who decides
 
+The Board of Directors is above the President. The Board sets direction and how much risk Precious People Care Group can accept. The Board does not run daily care.
+
+The President is accountable overall. The Director of Client Services and the Director of Finance own risk in their areas. They sit at the same level. The GRC Lead sits beside the President, checks evidence, gives fair hearing and escalates concerns. The GRC Lead does not own the care or finance decision. The HR Lead owns hiring, onboarding, training records and offboarding access removal.
+
+Under the Director of Client Services, the line is Client Services Manager, then Coordinators of Client Services, then Supervisors of Client Services. Supervisors run the day to day in the homes and day program. Coordinators coordinate staff, clients and sites. The Manager owns service delivery across sites.
+
 | Decision | Responsible | Accountable | Consulted | Informed |
 |---|---|---|---|---|
-| Approve a new AI tool | GRC Lead | Operations Manager | Care Coordinator and Privacy | All site leads |
-| Accept a risk | Risk owner | Operations Manager | People affected | Site leads |
-| Approve a vendor | GRC Lead | Finance Lead | IT and Privacy | Site leads |
-| Respond to an incident | Site lead | Operations Manager | Privacy and HR | Family or funder if required |
+| Approve a new AI tool | GRC Lead | President | Director of Client Services, Director of Finance, HR Lead, Client Services Manager, Coordinators and people affected | Board of Directors if risk is high, Supervisors and all staff affected |
+| Accept a risk | Director who owns the area | President | GRC Lead and people affected | Board of Directors if risk is high, Manager, Coordinators and Supervisors |
+| Approve a vendor | GRC Lead with the Director who owns the area | President, or Director of Finance for finance vendors within approved limits | Director of Client Services, HR Lead and Privacy | Manager, Coordinators and Supervisors |
+| Respond to an incident | Supervisor of Client Services first, Coordinator of Client Services coordinates | Director of Client Services | GRC Lead, HR Lead and Privacy | President at once, Board of Directors if serious, family or funder if required |
 
 Fair hearing matters here. Before we accept a risk or approve a tool, we consult the people affected. We do not only inform them after the decision.
 
 ## Top 3 risks
 
-1. Client information is exposed. This includes names, addresses and ID. It can happen if records are shared too widely, if a vendor has more access than needed, or if details are pasted into a public AI tool. The client can be identified and harmed. This is our top risk because client identity information is high risk. Owner: GRC Lead.
+1. Client information is exposed. This includes names, addresses and ID. It can happen if records are shared too widely, if a vendor has more access than needed, or if details are pasted into a public AI tool. The client can be identified and harmed. This is our top risk because client identity information is high risk. Owner: GRC Lead, with the Director of Client Services accountable for care records.
 
-2. Staff use shadow AI without rules. Staff use Copilot or ChatGPT for ideas with no guidance. Sensitive details can leave Precious People Care Group systems and unchecked drafts can be used. Owner: Care Services Coordinator.
+2. Staff use shadow AI without rules. Staff use Copilot or ChatGPT for ideas with no guidance. Sensitive details can leave Precious People Care Group systems and unchecked drafts can be used. Owner: Client Services Manager, with Coordinators and Supervisors enforcing the rule in each site.
 
-3. Former staff keep system access. This can happen when an offboarding step is missed. The person could still reach sensitive records. Owner: HR Lead.
+3. Former staff keep system access. This can happen when an offboarding step is missed. The person could still reach sensitive records. Owner: HR Lead, with Coordinators confirming access is removed.
 
 ## AI intake
 
