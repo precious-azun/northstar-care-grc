@@ -24,14 +24,104 @@ This page covers client and staff records. It also covers scheduling, vendor sys
 
 Clinical diagnosis and treatment are out of scope. GRC supports safe operations. It does not replace clinicians.
 
+## Precious People Care Group at a glance
+
+This picture shows what Precious People Care Group does, the systems and sensitive information involved, the main risks, and how GRC and human checking protect people.
+
+```mermaid
+flowchart TB
+    ORG["Precious People Care Group<br/>Alberta, Canada<br/>6 homes, 1 day program<br/>About 90 staff and 60 clients"]
+
+    subgraph SERVICES["What we do"]
+        direction LR
+        HOME["Residential homes"]
+        DAY["Day program"]
+        COORD["Care, staffing and<br/>transport coordination"]
+    end
+
+    subgraph SYSTEMS["Systems we use"]
+        direction LR
+        SHARE["ShareVision<br/>care records"]
+        SPARK["Sparkrock<br/>scheduling and finance"]
+        M365["Microsoft 365"]
+        DYN["Dynamics<br/>HR"]
+    end
+
+    subgraph DATA["Sensitive information"]
+        direction LR
+        CLIENT["Client names<br/>addresses and ID"]
+        HEALTH["Health and disability<br/>records and incidents"]
+        STAFF["Staff HR and<br/>payroll information"]
+    end
+
+    subgraph RISKS["Top risks"]
+        direction LR
+        EXPOSE["Client information<br/>is exposed"]
+        SHADOW["Shadow AI<br/>Copilot or ChatGPT<br/>used without approval"]
+        ACCESS["Former staff<br/>keep system access"]
+    end
+
+    subgraph GRC["How GRC protects people"]
+        direction LR
+        DOC["Write decisions down"]
+        FAIR["Fair hearing for<br/>people affected"]
+        OWNER["One named owner<br/>for each decision"]
+        REVIEW["Privacy and vendor<br/>review before approval"]
+    end
+
+    subgraph DECIDE["Who decides"]
+        direction LR
+        OPS["Operations Manager<br/>accountable"]
+        GRCLEAD["GRC Lead"]
+        CARELEAD["Care Services<br/>Coordinator"]
+        HRLEAD["HR Lead"]
+    end
+
+    HUMAN["Human checker<br/>Checks every AI draft<br/>Can stop or override it<br/>No client information in public AI"]
+
+    ORG --> SERVICES
+    SERVICES --> SYSTEMS
+    SYSTEMS -->|"hold"| DATA
+    DATA -->|"must be protected from"| RISKS
+    GRC -->|"controls"| RISKS
+    DECIDE -->|"own and approve"| GRC
+    SHADOW -->|"AI output is only a draft"| HUMAN
+    HUMAN -->|"approved use only"| ORG
+
+    classDef org fill:#14532d,stroke:#052e16,color:#ffffff,stroke-width:3px
+    classDef service fill:#dcfce7,stroke:#16a34a,color:#14532d,stroke-width:2px
+    classDef system fill:#dbeafe,stroke:#2563eb,color:#1e3a8a,stroke-width:2px
+    classDef data fill:#ffe4e6,stroke:#e11d48,color:#881337,stroke-width:2px
+    classDef risk fill:#ffedd5,stroke:#ea580c,color:#7c2d12,stroke-width:2px
+    classDef grc fill:#ede9fe,stroke:#7c3aed,color:#4c1d95,stroke-width:2px
+    classDef decide fill:#ccfbf1,stroke:#0f766e,color:#134e4a,stroke-width:2px
+    classDef human fill:#fef9c3,stroke:#ca8a04,color:#713f12,stroke-width:3px
+
+    class ORG org
+    class HOME,DAY,COORD service
+    class SHARE,SPARK,M365,DYN system
+    class CLIENT,HEALTH,STAFF data
+    class EXPOSE,SHADOW,ACCESS risk
+    class DOC,FAIR,OWNER,REVIEW grc
+    class OPS,GRCLEAD,CARELEAD,HRLEAD decide
+    class HUMAN human
+
+    style SERVICES fill:#f0fdf4,stroke:#16a34a,stroke-width:2px
+    style SYSTEMS fill:#eff6ff,stroke:#2563eb,stroke-width:2px
+    style DATA fill:#fff1f2,stroke:#e11d48,stroke-width:2px
+    style RISKS fill:#fff7ed,stroke:#ea580c,stroke-width:2px
+    style GRC fill:#f5f3ff,stroke:#7c3aed,stroke-width:2px
+    style DECIDE fill:#f0fdfa,stroke:#0f766e,stroke-width:2px
+```
+
 ## Systems we use
 
 | System | What it is for | Owner | Information it holds |
 |---|---|---|---|
+| ShareVision | Care records, client plans, notes and incidents | Care Services Coordinator | Health and disability records, names, addresses and ID |
+| Sparkrock | Scheduling and finance, shifts, invoicing and funding reports | Finance Lead | Staff scheduling, financial and funder information |
 | Microsoft 365 | Email, documents and meetings | Operations Manager | Internal work and some client references |
-| Care records system | Client plans, notes and incidents | Care Services Coordinator | Health and disability records, names, addresses and ID |
-| Scheduling and HR system | Shifts, onboarding and training | HR Lead | Staff personal information and payroll related data |
-| Finance system | Invoicing and funding reports | Finance Lead | Financial and funder information |
+| Dynamics HR | HR, onboarding and training | HR Lead | Staff personal information and payroll related data |
 
 ## Sensitive information
 
