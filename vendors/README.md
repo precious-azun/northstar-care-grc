@@ -1,3 +1,3 @@
 # vendors
 
-Fictional Precious People artifacts only. No real employer/client data.
+Fictional Precious People Care Group artifacts only. No real employer/client data.

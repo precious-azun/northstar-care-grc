@@ -8,7 +8,7 @@ Repo name: `northstar-care-grc` under github.com/precious-azun
 3. Create repository.
 4. On the empty repo page, click "uploading an existing file".
 5. Drag in all files/folders from this northstar-grc-github folder (unzip first if using the zip).
-6. Commit message: `Week 1: Precious People page one template`
+6. Commit message: `Week 1: Precious People Care Group page one template`
 7. Commit. Check README renders on the repo home page.
 8. Pin the repo on your GitHub profile and add the link to LinkedIn / CV only after page one is filled in.
 
@@ -17,7 +17,7 @@ Repo name: `northstar-care-grc` under github.com/precious-azun
 cd northstar-grc-github
 git init
 git add .
-git commit -m "Week 1: Precious People page one template"
+git commit -m "Week 1: Precious People Care Group page one template"
 git branch -M main
 git remote add origin https://github.com/precious-azun/northstar-care-grc.git
 git push -u origin main
