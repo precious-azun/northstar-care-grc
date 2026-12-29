@@ -1,4 +1,4 @@
-# NorthStar Care Group. Page One
+# NorthStar Care Group. 
 
 Week 1 artifact by Precious Azun.
 
