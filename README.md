@@ -1,8 +1,8 @@
-# NorthStar Care Group. 
+# Precious People Care Group. 
 
 Week 1 artifact by Precious Azun.
 
-NorthStar Care Group is a fictional organisation I created for my GRC learning. It is not a real employer. No real client, patient or staff information is used here.
+Precious People Care Group is a fictional organisation I created for my GRC learning. It is not a real employer. No real client, patient or staff information is used here.
 
 My focus is healthcare and privacy GRC. I am also learning vendor risk and AI governance, with a human checking the work before it is used.
 
@@ -10,13 +10,13 @@ My focus is healthcare and privacy GRC. I am also learning vendor risk and AI go
 
 GRC is documentation, analysis, fair hearing and collaboration with people. A person can specialise in governance or in compliance.
 
-For NorthStar, this means we write decisions down. We hear the people affected before a decision is final. One named person owns each decision and is accountable for it.
+For Precious People, this means we write decisions down. We hear the people affected before a decision is final. One named person owns each decision and is accountable for it.
 
 ## Scope
 
-NorthStar is based in Alberta, Canada. My own job search is global and remote. NorthStar stays Canadian so the care model is clear and believable.
+Precious People is based in Alberta, Canada. My own job search is global and remote. Precious People stays Canadian so the care model is clear and believable.
 
-NorthStar runs residential homes for adults with disabilities. It also runs a day program and coordinates care, staffing and transportation.
+Precious People runs residential homes for adults with disabilities. It also runs a day program and coordinates care, staffing and transportation.
 
 The size is 6 homes and 1 day program site. There are about 90 staff and about 60 clients. This size sounds about right for the organisation I want to run one day.
 
@@ -39,11 +39,11 @@ Client information is our most sensitive information. This includes names, addre
 
 We also hold staff HR, scheduling and payroll information. We hold safeguarding reports and family contact details.
 
-Client names, addresses and ID are high risk information. If this information is exposed, a client can be identified and harmed. Trust in NorthStar would be lost. Protecting client information comes first.
+Client names, addresses and ID are high risk information. If this information is exposed, a client can be identified and harmed. Trust in Precious People would be lost. Protecting client information comes first.
 
-## AI at NorthStar today
+## AI at Precious People today
 
-NorthStar does not use AI in care delivery. No AI decides care. No AI files notes. No AI sorts clients.
+Precious People does not use AI in care delivery. No AI decides care. No AI files notes. No AI sorts clients.
 
 My concern is shadow AI. Staff may use Microsoft Copilot or ChatGPT on their own for ideas or drafting, without approval. A staff member could paste a client name, address, ID or note into a public AI tool. That would be a privacy breach, even if the person only wanted ideas faster.
 
@@ -79,7 +79,7 @@ Fair hearing matters here. Before we accept a risk or approve a tool, we consult
 
 1. Client information is exposed. This includes names, addresses and ID. It can happen if records are shared too widely, if a vendor has more access than needed, or if details are pasted into a public AI tool. The client can be identified and harmed. This is our top risk because client identity information is high risk. Owner: GRC Lead.
 
-2. Staff use shadow AI without rules. Staff use Copilot or ChatGPT for ideas with no guidance. Sensitive details can leave NorthStar systems and unchecked drafts can be used. Owner: Care Services Coordinator.
+2. Staff use shadow AI without rules. Staff use Copilot or ChatGPT for ideas with no guidance. Sensitive details can leave Precious People systems and unchecked drafts can be used. Owner: Care Services Coordinator.
 
 3. Former staff keep system access. This can happen when an offboarding step is missed. The person could still reach sensitive records. Owner: HR Lead.
 
