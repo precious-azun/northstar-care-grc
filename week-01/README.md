@@ -1,4 +1,4 @@
-# Precious People Care Group. Page One
+# Precious People Care Group
 
 Week 1 artifact by Precious Azun.
 
