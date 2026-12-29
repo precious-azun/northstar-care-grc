@@ -14,7 +14,7 @@ For Precious People, this means we write decisions down. We hear the people affe
 
 ## Scope
 
-Precious People is based in Alberta, Canada. My own job search is global and remote. Precious People stays Canadian so the care model is clear and believable.
+Precious People Care Group is based in Alberta, Canada. My own job search is global and remote. Precious People Care Group stays Canadian so the care model is clear and believable.
 
 Precious People runs residential homes for adults with disabilities. It also runs a day program and coordinates care, staffing and transportation.
 
