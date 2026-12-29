@@ -73,12 +73,12 @@ flowchart TB
         direction TB
         BOARD["Board of Directors<br/>sets direction and risk appetite"]
         PRES["President<br/>accountable overall"]
-        DIRECTORS["Director of Client Services and Director of Finance<br/>own risk in their areas"]
+        DIRECTORS["Director of Client Services and Director of Finance<br/>own risk in their areas<br/>Client Services Director is liable for incidents"]
         GRCLEAD["GRC Lead<br/>beside the President, checks evidence and escalates"]
         HRLEAD["HR Lead"]
-        MANAGER["Client Services Manager"]
-        COORDLEAD["Coordinators of Client Services"]
-        SUPERVISOR["Supervisors of Client Services"]
+        MANAGER["Client Services Manager<br/>liable for incidents"]
+        COORDLEAD["Coordinators of Client Services<br/>coordinate incidents"]
+        SUPERVISOR["Supervisors of Client Services<br/>respond first to incidents"]
         BOARD --> PRES
         PRES --> DIRECTORS
         PRES --> GRCLEAD
@@ -178,7 +178,9 @@ Under the Director of Client Services, the line is Client Services Manager, then
 | Approve a new AI tool | GRC Lead | President | Director of Client Services, Director of Finance, HR Lead, Client Services Manager, Coordinators and people affected | Board of Directors if risk is high, Supervisors and all staff affected |
 | Accept a risk | Director who owns the area | President | GRC Lead and people affected | Board of Directors if risk is high, Manager, Coordinators and Supervisors |
 | Approve a vendor | GRC Lead with the Director who owns the area | President, or Director of Finance for finance vendors within approved limits | Director of Client Services, HR Lead and Privacy | Manager, Coordinators and Supervisors |
-| Respond to an incident | Supervisor of Client Services first, Coordinator of Client Services coordinates | Director of Client Services | GRC Lead, HR Lead and Privacy | President at once, Board of Directors if serious, family or funder if required |
+| Respond to an incident | Supervisor of Client Services first, Coordinator of Client Services coordinates | Client Services Manager and Director of Client Services are liable | GRC Lead, HR Lead and Privacy | President at once, Board of Directors if serious, family or funder if required |
+
+For an incident, the Supervisor of Client Services responds first and the Coordinator of Client Services coordinates the response. The Client Services Manager and the Director of Client Services are liable for the outcome.
 
 Fair hearing matters here. Before we accept a risk or approve a tool, we consult the people affected. We do not only inform them after the decision.
 
